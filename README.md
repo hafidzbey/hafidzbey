@@ -25,6 +25,26 @@ Most production code is in private repositories. Summaries:
 
 Currently developing **GuideTennis**, **weind.id** and **Antariksa AI**.
 
+## Open-source demos
+
+Live frontend demos (full-stack source in each repo):
+
+| Project | What it is | Live demo |
+|---|---|---|
+| [AgroSense](https://github.com/hafidzbey/AgroSense) | Hydroponic greenhouse telemetry, IoT ingestion & RAG AI agronomy | [Demo](https://agrosense-teal.vercel.app) |
+| [PipelineLab](https://github.com/hafidzbey/PipelineLab) | Visual node-based ML pipeline studio | [Demo](https://pipelinelab.vercel.app) |
+| [VisionForge](https://github.com/hafidzbey/VisionForge) | Node-based computer vision workflow builder & YOLO inference | [Demo](https://visionforge-mu.vercel.app) |
+| [ChillerTwin](https://github.com/hafidzbey/ChillerTwin) | 3D central HVAC digital twin with real-time telemetry | [Demo](https://chillertwin.vercel.app) |
+| [FactoryTwin](https://github.com/hafidzbey/FactoryTwin) | Real-time 3D warehouse & industrial telemetry | [Demo](https://factorytwin-green.vercel.app) |
+| [KargoTrack](https://github.com/hafidzbey/KargoTrack) | Fleet management & live shipment telemetry SaaS | [Demo](https://kargotrack-six.vercel.app) |
+| [WarehouseFlow](https://github.com/hafidzbey/WarehouseFlow) | 3D AMR warehouse operations & fleet telemetry | [Demo](https://warehouseflow-flame.vercel.app) |
+| [SchemaScope](https://github.com/hafidzbey/SchemaScope) | Visual PostgreSQL schema explorer & ERD builder | [Demo](https://schemascope-alpha.vercel.app) |
+| [AuditVault](https://github.com/hafidzbey/AuditVault) | Enterprise data room, audit approval workflow & RAG AI | [Demo](https://auditvault-beta.vercel.app) |
+| [RetailPulse](https://github.com/hafidzbey/RetailPulse) | Live retail analytics, WebRTC monitoring & YOLO pose detection | [Demo](https://retailpulse-mu.vercel.app) |
+| [HomeGuard](https://github.com/hafidzbey/HomeGuard) | 3D spatial residential security & perimeter intelligence | [Demo](https://homeguard-self.vercel.app) |
+| [SkyRoute](https://github.com/hafidzbey/SkyRoute) | UAV ground control station with 3D satellite mapping | [Demo](https://skyroute-eight-nu.vercel.app) |
+| [WireWeave](https://github.com/hafidzbey/WireWeave) | Visual data orchestration & workflow automation studio | [Demo](https://wireweave.vercel.app) |
+
 ## Stack
 
 Next.js · React · TypeScript · Python · Node.js · NestJS · PHP · PostgreSQL · Supabase · PostGIS · Prisma · Redis · Meilisearch · LLM APIs · MCP agents · Technical SEO · Docker · Cloudflare
