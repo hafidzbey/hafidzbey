@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06281c"/><stop offset=".55" stop-color="#087f4f"/><stop offset="1" stop-color="#0b3d2e"/></linearGradient></defs>
+<rect width="1200" height="320" rx="24" fill="url(#g)"/>
+<circle cx="1050" cy="40" r="180" fill="#ffffff" opacity="0.08"/><circle cx="1120" cy="300" r="140" fill="#f5c542" opacity="0.14"/>
+<text x="64" y="118" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="700" fill="#ffffff">Abdulloh Hafidz</text>
+<text x="66" y="168" font-family="Segoe UI,Arial,sans-serif" font-size="27" fill="#d9f5e6">Full-Stack Product Engineer · AI Systems · Technical SEO</text>
+<text x="66" y="216" font-family="Segoe UI,Arial,sans-serif" font-size="22" fill="#bfe9d4">Build AI Products. Rank on Google. Sell Online.</text>
+<text x="66" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#ffffff" opacity="0.85">Jakarta / Yogyakarta, Indonesia · Remote worldwide · Open to relocate US / UK / Dubai</text>
+</svg>
